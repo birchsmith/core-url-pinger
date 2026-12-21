@@ -1,0 +1,12 @@
+# birchsmith local ignores (3911ff)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.coverage
+coverage.xml
